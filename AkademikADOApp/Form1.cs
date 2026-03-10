@@ -45,6 +45,7 @@ namespace AkademikADOApp
                 // Tambah pesan koneksi berhasil
                 MessageBox.Show("Koneksi ke database berhasil");
             }
+            //Tambah catch error
             catch (Exception ex)
             {
                 MessageBox.Show("Koneksi Gagal: " + ex.Message);

@@ -59,6 +59,7 @@ namespace AkademikADOApp
             {
                 if (conn != null && conn.State == ConnectionState.Open)
                 {
+                    // Tambah fungsi tutup koneksi
                     conn.Close();
                     lblStatus.Text = "Status : Database Disconnected";
                     MessageBox.Show("Koneksi ke database ditutup!");

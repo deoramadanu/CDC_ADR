@@ -72,6 +72,7 @@ namespace AkademikADOApp
                     MessageBox.Show("Database belum terkoneksi.");
                 }
             }
+            // tambah catch error
             catch (Exception ex)
             {
                 MessageBox.Show("Gagal menutup koneksi : " + ex.Message);

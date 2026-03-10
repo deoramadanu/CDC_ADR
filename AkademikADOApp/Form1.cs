@@ -8,6 +8,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+// menambahkan using system.data.sqlclient
+
 
 namespace AkademikADOApp
 {

@@ -40,6 +40,7 @@ namespace AkademikADOApp
                 // tambah fungsi koneksi
                 conn = new SqlConnection(connString);
                 conn.Open();
+                // Tambah label status
                 lblStatus.Text = "status : Database Connected";
                 MessageBox.Show("Koneksi ke database berhasil");
             }

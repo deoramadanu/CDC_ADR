@@ -68,6 +68,7 @@ namespace AkademikADOApp
                 }
                 else
                 {
+                    // Tambah pesan belum terkoneksi
                     MessageBox.Show("Database belum terkoneksi.");
                 }
             }

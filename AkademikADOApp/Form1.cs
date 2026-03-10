@@ -75,6 +75,7 @@ namespace AkademikADOApp
             // tambah catch error
             catch (Exception ex)
             {
+                // tambah pesan gagal menutup koneksi
                 MessageBox.Show("Gagal menutup koneksi : " + ex.Message);
             }
         }

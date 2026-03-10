@@ -20,6 +20,8 @@ namespace AkademikADOApp
         string connString = @"Data Source=LAPTOP-CRRUM44H\ALFILLADEO;Initial Catalog=DBAkademikADO;Integrated Security=True";
         // Object SqlConnection
         SqlConnection conn;
+
+        // public form 1 
         public Form1()
         {
             InitializeComponent();

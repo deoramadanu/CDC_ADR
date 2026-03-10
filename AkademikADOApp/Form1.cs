@@ -63,6 +63,7 @@ namespace AkademikADOApp
                     conn.Close();
                     // Perbaiki status koneksi
                     lblStatus.Text = "Status : Database Disconnected";
+                    // Tambah pesan koneksi ditutup
                     MessageBox.Show("Koneksi ke database ditutup!");
                 }
                 else

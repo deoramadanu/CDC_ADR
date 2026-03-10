@@ -13,6 +13,7 @@ using System.Windows.Forms;
 
 namespace AkademikADOApp
 {
+    // tambah form 1
     public partial class Form1 : Form
     {
         // Connection String
